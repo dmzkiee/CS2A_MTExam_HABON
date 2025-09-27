@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vigan City, Ilocos Sur — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title"> Vigan City, Ilocos Sur</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="cart-area">
+        <button id="cartBtn" aria-label="Open cart">Cart (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="assets/hero.webp" alt="Ilocos Sur landscape hero image" />
+    <div class="hero-overlay">
+      <h2>Discover Ilocos Sur</h2>
+      <p>Local spots, crafts and adventures — curated for you.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Section (1) Tourist Spots -->
+    <section class="section feature-spots">
+      <!-- Feature presentation -->
+      <div class="feature-presentation">
+        <img src="assets/feature spot.jpg" alt="Featured tourist spot" />
+        <div>
+          <h2>Featured: Vigan Heritage</h2>
+          <p>Historic charm and cultural experiences in one place.</p>
+        </div>
+      </div>
+
+      <!-- 3 spots (each must have exactly 3 sentences & >=5 hashtags) -->
+      <div class="spots-grid">
+        <article class="spot-card">
+          <img src="assets/VHV.jpg" alt="Vigan Heritage Village" />
+          <h3>Vigan Heritage Village</h3>
+          <p>
+            Vigan is a well-preserved Spanish colonial town famous for Calle Crisologo and cobblestone streets. 
+            Walking around the town gives you a glimpse into 17th-century architecture and local life. 
+            Local crafts and food make the area a vibrant cultural destination.
+          </p>
+          <div class="hashtags">
+            <span>#Vigan</span> <span>#Heritage</span> <span>#CalleCrisologo</span> <span>#UNESCO</span> <span>#History</span>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img src="assets/Bantay Church & Bell Tower.jpg" alt="Bantay Church Bell Tower"  />
+          <h3>Bantay Church & Bell Tower</h3>
+          <p>
+            The Bantay bell tower offers panoramic views of Vigan and the surrounding plains. 
+            It served historically as both a watchtower and a pilgrimage destination. 
+            Visitors enjoy the climb and the storytelling of local guides.
+          </p>
+          <div class="hashtags">
+            <span>#Bantay</span> <span>#BellTower</span> <span>#Viewpoint</span> <span>#Pilgrimage</span> <span>#ViganViews</span>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img src="assets/baluarte.webp" alt="Baluarte" />
+          <h3>Baluarte</h3>
+          <p> 
+            Baluarte is a wildlife park and zoo created as a conservation and tourist attraction. 
+            It showcases native and exotic animals along landscaped paths and viewpoints. 
+            Families and photographers love its mix of animals and scenic backdrops.
+          </p>
+          <div class="hashtags">
+            <span>#Baluarte</span> <span>#Zoo</span> <span>#Wildlife</span> <span>#FamilyFun</span> <span>#Photography</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section (2) Locale Products (4-column grid, 12 items) -->
+    <section class="section products-section">
+      <div class="feature-presentation">
+        <img src="assets/locale products.jpg" alt="Local products" />
+        <div>
+          <h2>Locale Products</h2>
+          <p>Handmade crafts, local delicacies, and woven fabrics from Ilocos Sur.</p>
+        </div>
+      </div>
+
+      <!-- Grid where JS will render 12 product cards -->
+      <div id="products-grid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Ilocos Sur — Tourist Spot</p>
+    </div>
+  </footer>
+
+  <script defer src="js/main.js"></script>
+</body>
+</html>

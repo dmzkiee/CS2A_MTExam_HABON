@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ilocos Sur — Contact Us</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Ilocos Sur</h1>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero contact-hero">
+    <img src="assets/hero.webp" alt="Contact hero" />
+    <div class="hero-overlay">
+      <h2>Contact Us</h2>
+      <p>Questions? Suggestions? Leave us a message.</p>
+    </div>
+  </section>
+
+  <main class="container contact-main">
+    <div class="contact-wrapper">
+      <!-- Main contact form area (80% width) -->
+      <section class="contact-area">
+        <div class="contact-banner">
+          <h3>Send a message</h3>
+        </div>
+
+        <form id="contactForm" class="contact-form" autocomplete="off">
+          <label>
+            Name
+            <input type="text" name="name" id="name" required />
+          </label>
+
+          <label>
+            Title
+            <input type="text" name="title" id="title" required />
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" id="message" rows="6" required></textarea>
+          </label>
+
+          <button type="submit">Submit</button>
+        </form>
+
+        <div class="map-and-info">
+          <div class="gmap">
+            <!-- Simple embed using query param; replace "Vigan" if you want another spot -->
+            <iframe
+              src="https://www.google.com/maps?q=Vigan,%20Ilocos%20Sur&output=embed"
+              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div> 
+
+          <iframe
+              src="https://www.google.com/maps?q=Vigan%20Heritage%20Village&output=embed"
+              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div> 
+          
+          <iframe
+              src="https://www.google.com/maps?q=Bantay%20Church%20and%20Bell%20Tower%2C%20Ilocos%20Sur&output=embed"
+              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div> 
+
+          <iframe
+              src="https://www.google.com/maps?q=Baluarte%20Zoo%2C%20Vigan%2C%20Ilocos%20Sur&output=embed"
+              width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div> 
+
+          <div class="locale-info">
+            <h4>Locale Contact</h4>
+            <p>Local Tourism Office<br/>Phone: 09090776107 <br/>Email: vigantourist@ilocossur.ph</p>
+          </div>
+        </div>
+      </section>
+</article>
+      <!-- Aside (20% width) -->
+      <aside class="profile-aside">
+        <img src="assets/dm.jpg" alt="Professional portrait" class="portrait" />
+        <h4>Dan Mark B. Habon</h4>
+        <p>BSCS — Year 2</p>
+        <p>Email: danmarkhabon@gmail.com</p>
+        <p>Phone: 09123797962</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year2"></span> Vigan Ilocos Sur — Contact Us</p>
+    </div>
+  </footer>
+
+  <script defer src="js/main.js"></script>
+</body>
+</html>
